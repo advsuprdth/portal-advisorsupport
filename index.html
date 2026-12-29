@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#60099e">
+  <title>Portal Internal Advisor Support</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #3b0764; }
+    iframe { display: block; border: 0; width: 100%; height: 100vh; height: 100dvh; background: #3b0764; }
+  </style>
+</head>
+<body>
+  <iframe id="app" title="Portal Internal Advisor Support"
+    allow="web-share; clipboard-write; fullscreen; camera" allowfullscreen></iframe>
+  <script>
+    // URL deployment GAS
+    var URL_GAS = 'https://script.google.com/macros/s/AKfycbw6fIXITnaJl0j1gs-H8nv6E6hg92Bwt54zSh9wt2-ig2i8q3ShyFJr3XoPywOP3t0GIQ/exec';
+    // Parameter seperti ?app=surat ikut diteruskan
+    document.getElementById('app').src = URL_GAS + window.location.search;
+  </script>
+</body>
+</html>
